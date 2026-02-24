@@ -19,11 +19,12 @@ redirect_from:
 
 I am currently an Assistant Researcher at Institute of Computing Technology (ICT), Chinese Academy of Sciences. 
 
-Before this, I obtained a Ph.D. from the School of Computer Science at Peking University in 2024, under the supervision of Prof. Bin Dai. I obtained my Master's degree from the School of Computer Science at Beijing Jiaotong University in 2020, under the supervision of Prof. [Liping Jing](https://faculty.bjtu.edu.cn/8249/). I obtained my Bachelor's degree in Energy and Power Engineering from Xi'an Jiaotong University in 2016. 
+Before this, I obtained a Ph.D. from the School of Computer Science at Peking University in 2024. I obtained my Master's degree from the School of Computer Science at Beijing Jiaotong University in 2020. I obtained my Bachelor's degree in Energy and Power Engineering from Xi'an Jiaotong University in 2016. 
 
 My research interest includes Autonomous Driving and Embodied Intelligence. Email:mincheng@ict.ac.cn.
 
 # 🔥 News
+- *2026.02*: &nbsp;🎉🎉 One paper is accepted by CVPR 2026 (WildRoad: Off-Road Network Extraction).
 - *2026.02*: &nbsp;🎉🎉 One paper is accepted by ICRA 2026 (ORAD-3D: Dataset for Off-Road Autonomous Driving).
 - *2026.01*: &nbsp;🎉🎉 Associate Editor for IROS 2026.
 - *2025.12*: &nbsp;🎉🎉 One paper is accepted by JFR (Survey for Off-Road Autonomous Driving).
@@ -43,9 +44,21 @@ My research interest includes Autonomous Driving and Embodied Intelligence. Emai
 - *2021.02*: &nbsp;🎉🎉 One paper is accepted RA-L (Parking for Autonomous Driving). 
 
 # 📝 Publications 
+**CVPR 2026:** **Beyond Endpoints: Path-Centric Reasoning for Vectorized Off-Road Network Extraction** [Arxiv](https://arxiv.org/abs/2512.10416) [Code](https://github.com/xiaofei-guan/MaGRoad)
+
+- Wenfei Guan, Jilin Mei, Tong Shen, Xumin Wu, Shuo Wang, **Chen Min**, Yu Hu
+
+- Dataset and Network for Vectorized Off-Road Network Extraction.
+  
+**ICRA 2026:** **Advancing Off-Road Autonomous Driving: The Large-Scale ORAD-3D Dataset and Comprehensive Benchmarks** [Arxiv](https://arxiv.org/abs/2510.16500) [Code](https://github.com/chaytonmin/ORAD-3D-Dataset-For-Off-Road-AD)
+
+- **Chen Min**, Jilin Mei, Heng Zhai, Shuai Wang, Tong Sun, Fanjie Kong, Haoyang Li, Fangyuan Mao, Fuyang Liu, Shuo Wang, Yiming Nie, Qi Zhu, Liang Xiao, Dawei Zhao, Yu Hu
+
+- The largest dataset specifically curated for off-road autonomous driving.
+
 **JFR 2025:** **Autonomous Driving in Unstructured Environments: How Far Have We Come?** [Arxiv](https://arxiv.org/abs/2410.07701) [Code](https://github.com/chaytonmin/Survey-Autonomous-Driving-in-Unstructured-Environments)
 
-- **Chen Min**, Shubin Si, Xu Wang, Hanzhang Xue, Dawei Zhao, Liang Xiao, Yiming Nie, Yu Hu, Xuelong Li, etc.
+- **Chen Min**, Shubin Si, Xu Wang, Hanzhang Xue, Dawei Zhao, Liang Xiao, Yiming Nie, Yu Hu, etc.
 
 - Comprehensive survey about Autonomous Driving in Unstructured Outdoor Environments.
 
