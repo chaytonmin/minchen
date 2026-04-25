@@ -25,7 +25,7 @@ My research interest includes Autonomous Driving and Embodied Intelligence. Emai
 
 # 🔥 News
 - *2026.02*: &nbsp;🎉🎉 One paper is accepted by CVPR 2026 (WildRoad: Off-Road Network Extraction).
-- *2026.02*: &nbsp;🎉🎉 One paper is accepted by ICRA 2026 (ORAD-3D: Dataset for Off-Road Autonomous Driving).
+- *2026.02*: &nbsp;🎉🎉 Two paper is accepted by ICRA 2026 (ORAD-3D: Dataset for Off-Road Autonomous Driving).
 - *2026.01*: &nbsp;🎉🎉 Associate Editor for IROS 2026.
 - *2025.12*: &nbsp;🎉🎉 One paper is accepted by JFR (Survey for Off-Road Autonomous Driving).
 - *2025.08*: &nbsp;🎉🎉 Selected for the Member of the Professional Committee on Visual Perception Intelligent Systems, China Society of Image and Graphics.
