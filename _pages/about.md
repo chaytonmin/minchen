@@ -24,6 +24,7 @@ Before this, I obtained a Ph.D. from the School of Computer Science at Peking Un
 My research interest includes Autonomous Driving and Embodied Intelligence. Email:mincheng@ict.ac.cn.
 
 # 🔥 News
+- *2026.07*: &nbsp;🎉🎉 One paper is accepted by ACMMM 2026 (Ground4D: 4D Off-Road FeedForward Scene Reconstruction).
 - *2026.02*: &nbsp;🎉🎉 One paper is accepted by CVPR 2026 (WildRoad: Off-Road Network Extraction).
 - *2026.02*: &nbsp;🎉🎉 Two paper is accepted by ICRA 2026 (ORAD-3D: Dataset for Off-Road Autonomous Driving).
 - *2026.01*: &nbsp;🎉🎉 Associate Editor for IROS 2026.
