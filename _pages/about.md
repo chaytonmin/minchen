@@ -24,8 +24,12 @@ Before this, I obtained a Ph.D. from the School of Computer Science at Peking Un
 My research interest includes Autonomous Driving and Embodied Intelligence. Email:mincheng@ict.ac.cn.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One paper is accepted by TMM 2026 (OT-Drive: Generalizable Multimodal Traversable Area Segmentation).
+- *2026.10*: &nbsp;🎉🎉 One paper is accepted by PR 2026 (PointSlice: 3D object detection from point clouds).
+- *2026.08*: &nbsp;🎉🎉 One paper is accepted by RA-L 2026 (A Large-Scale Multispectral Dataset and Comprehensive Benchmark).
 - *2026.07*: &nbsp;🎉🎉 One paper is accepted by ACMMM 2026 (Ground4D: 4D Off-Road FeedForward Scene Reconstruction).
-- *2026.02*: &nbsp;🎉🎉 One paper is accepted by CVPR 2026 (WildRoad: Off-Road Network Extraction).
+- *2026.04*: &nbsp;🎉🎉 One paper is accepted by Neural Networks 2026 (SEA: Hierarchically searching efficient adapters).
+- *2026.02*: &nbsp;🎉🎉 One paper is accepted by CVPR 2026 (Off-Road Network Extraction).
 - *2026.02*: &nbsp;🎉🎉 Two paper is accepted by ICRA 2026 (ORAD-3D: Dataset for Off-Road Autonomous Driving).
 - *2026.01*: &nbsp;🎉🎉 Associate Editor for IROS 2026.
 - *2025.12*: &nbsp;🎉🎉 One paper is accepted by JFR (Survey for Off-Road Autonomous Driving).
@@ -45,6 +49,18 @@ My research interest includes Autonomous Driving and Embodied Intelligence. Emai
 - *2021.02*: &nbsp;🎉🎉 One paper is accepted RA-L (Parking for Autonomous Driving). 
 
 # 📝 Publications 
+**TMM 2026:** **OT-Drive: Optimal Transport Guided by Scene Anchors for Generalizable Multimodal Traversable Area Segmentation** [TMM](https://ieeexplore.ieee.org/abstract/document/11841181/).
+
+- Zhihua Zhao, Guoqiang Li, Kangping Lu, **Chen Min**
+
+- Generalizable Multimodal Traversable Area Segmentation for Off-Road Scenes.
+
+**ACM MM 2026:** **Ground4D: Spatially-Grounded Feedforward 4D Reconstruction for Unstructured Off-Road Scenes** [ACM MM]([https://arxiv.org/abs/2512.10416](https://dl.acm.org/doi/abs/10.1145/3767308.3835513?__cf_chl_rt_tk=Ct-6xUC_Y26B0RWdaQfTWKq_Bo4VusSLGvv16Q_9iP8u7_ifV7-jK8HrSO4aNju6EyKWEtSo6QjggP4KZid1qy22umE9sbunjbhrSebxODcqn5TqsXN7Id73b8U5nd3MAQOMvxoKgndLjxXT7is1rZXEPtOlaTw)) [Code](https://github.com/wsnbws/Ground4D)
+
+- Shuo Wang, Jilin Mei, Fuyang Liu, Wenfei Guan, Fanjie Kong, Zhihua Zhao, Shuai Wang, **Chen Min**, Yu Hu
+
+- Feedforward 4D Reconstruction for Unstructured Off-Road Scenes.
+  
 **CVPR 2026:** **Beyond Endpoints: Path-Centric Reasoning for Vectorized Off-Road Network Extraction** [Arxiv](https://arxiv.org/abs/2512.10416) [Code](https://github.com/xiaofei-guan/MaGRoad)
 
 - Wenfei Guan, Jilin Mei, Tong Shen, Xumin Wu, Shuo Wang, **Chen Min**, Yu Hu
